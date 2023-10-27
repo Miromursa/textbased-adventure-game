@@ -19,6 +19,7 @@ Entwickelt ein einfaches textbasiertes Abenteuerspiel in Java. Ihr sollt die Gru
 ### Benutzereingabe:
 
 - Implementiert textbasierte Entscheidungs- und Interaktionsmöglichkeiten. (Keine GUI)
+- (Optional: Umgang mit ungültigen Eingaben)
 
 ### Abenteuerelemente:
 
