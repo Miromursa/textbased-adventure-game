@@ -12,3 +12,5 @@
 # Built Visual Studio Code Extensions
 *.vsix
 
+bin/AdventureGame.class
+bin/AdventureGame$Weapon.class
