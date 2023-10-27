@@ -52,16 +52,11 @@ Entwickelt ein einfaches textbasiertes Abenteuerspiel in Java. Ihr sollt die Gru
 
 Randnotiz für die Abgabe:
 
-- Diese Übung zielt darauf ab, die Studierenden auf mehreren Ebenen zu fördern:
-
+Diese Übung zielt darauf ab, die Studierenden auf mehreren Ebenen zu fördern:
 - Neue Perspektiven: Sie eröffnet eine andere Sichtweise auf das Programmieren durch die Integration von Spielmechaniken und Entscheidungsbaumkonzepten.
-
 - Festigung der Grundlagen: Hier wird ein konkreter Rahmen geschaffen, in dem grundlegende Konzepte wie Schleifen, Bedingungen und Benutzereingaben wiederholt und vertieft werden können.
-
 - Einfachheit: Die Übung vermeidet die Einführung zahlreicher neuer Konzepte, und fokussiert sich auf die Verfestigung der Basics.
-
 - Kreativer Freiraum: Die Studierenden haben die Möglichkeit, das Spiel nach eigenen Ideen zu erweitern, sei es durch neue Waffen, Feinde oder Handlungsstränge.
-
 - Spaß: Letztlich soll die Übung nicht nur lehrreich, sondern auch unterhaltsam sein, um die Motivation hoch zu halten.
 
 Die Übung ist so gestaltet, dass sie in einer 2-stündigen Sitzung abgeschlossen werden kann, bietet jedoch genügend Raum für Erweiterungen und Vertiefungen in zukünftigen Sitzungen.
